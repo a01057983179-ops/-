@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실전 주도(酒道) 마이크로러닝 과정 - 상세페이지</title>
+    <!-- Tailwind CSS 로드 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Inter, Noto Sans KR) 로드 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome 아이콘 로드 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans KR', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            50: '#fdf9ee',
+                            100: '#f9f0d3',
+                            200: '#f2dea7',
+                            300: '#e8c471',
+                            400: '#dda542',
+                            500: '#c38423',
+                            600: '#a7661b',
+                            700: '#8b4d19',
+                            800: '#723e19',
+                            900: '#5e3218',
+                        },
+                        navy: {
+                            900: '#0B1528',
+                            950: '#060B14'
+                        }
+                    },
+                    boxShadow: {
+                        'premium': '0 20px 40px -15px rgba(0, 0, 0, 0.5)',
+                        'gold-neon': '0 0 25px rgba(221, 165, 66, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0B1528;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #dda542;
+            border-radius: 3px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-navy-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-gold-400 selection:text-navy-950">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-navy-900/80 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-gold-500 to-gold-300 flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-graduation-cap text-navy-950 text-lg"></i>
+                </div>
+                <span class="font-extrabold text-sm sm:text-lg tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-gold-300 to-gold-100">비즈니스 실전 매너 과정</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#test" class="hover:text-gold-400 transition-colors">자가진단</a>
+                <a href="#features" class="hover:text-gold-400 transition-colors">과정특징</a>
+                <a href="#curriculum" class="hover:text-gold-400 transition-colors">커리큘럼</a>
+                <a href="#benefits" class="hover:text-gold-400 transition-colors">수강혜택</a>
+            </nav>
+            <div>
+                <a href="#register" class="bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-navy-950 text-xs sm:text-sm font-bold py-2.5 px-4 sm:px-6 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105 hover:shadow-gold-neon inline-flex items-center gap-2">
+                    <span>수강 신청하기</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (포스터 메인 카피 확장 배치) -->
+    <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden py-12 sm:py-20">
+        <!-- Background Gradient Mesh -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(195,132,35,0.12),transparent_50%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(11,21,40,0.5),transparent_60%)]"></div>
+        
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Text Content -->
+            <div class="lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-gold-500/10 border border-gold-500/30 text-gold-400 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-gold-500"></span>
+                    </span>
+                    B2B 사내 교육과정 • 한국술교육원 검수 완료
+                </div>
+                
+                <h1 class="space-y-3">
+                    <span class="block text-lg sm:text-2xl lg:text-3xl font-bold text-slate-300">
+                        신입사원 술자리, 아직도 불안하세요?
+                    </span>
+                    <span class="block text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-gold-100 to-white">
+                        실전 주도(酒道)<br class="hidden sm:inline"> 마이크로러닝 과정
+                    </span>
+                </h1>
+                
+                <p class="text-base sm:text-lg lg:text-xl text-slate-300/90 leading-relaxed font-light max-w-2xl mx-auto lg:mx-0">
+                    실수는 한순간, 평판은 영원합니다. <br class="sm:hidden">회식 직전 5분, 스마트폰으로 몰래 보고 완벽한 매너를 갖추는 가장 강력한 평판 치트키를 만나보세요.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                    <a href="#register" class="bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-navy-950 font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-gold-neon transition-all duration-300 transform hover:-translate-y-1 text-center flex items-center justify-center gap-3">
+                        <i class="fa-solid fa-graduation-cap text-lg"></i>
+                        <span>수강신청 바로 가기</span>
+                    </a>
+                    <a href="#curriculum" class="border border-white/20 hover:border-gold-400/50 hover:bg-white/5 text-slate-200 hover:text-gold-300 font-bold py-4 px-8 rounded-xl transition-all duration-300 text-center flex items-center justify-center gap-3">
+                        <span>커리큘럼 미리보기</span>
+                        <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Info Highlights -->
+                <div class="grid grid-cols-3 gap-4 pt-6 max-w-lg mx-auto lg:mx-0 border-t border-white/10">
+                    <div class="text-center lg:text-left">
+                        <p class="text-2xl sm:text-3xl font-extrabold text-gold-400">8차시</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">완벽 핵심 정립</p>
+                    </div>
+                    <div class="text-center lg:text-left">
+                        <p class="text-2xl sm:text-3xl font-extrabold text-gold-400">5분</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">러닝타임 혁신</p>
+                    </div>
+                    <div class="text-center lg:text-left">
+                        <p class="text-2xl sm:text-3xl font-extrabold text-gold-400">POV</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">1인칭 실전 연출</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Vector/Illustrative Graphics (캐릭터 삽입) -->
+            <div class="lg:col-span-5 relative flex justify-center items-center">
+                <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gold-500/10 blur-3xl -z-10"></div>
+                <!-- Frame Wrapper mimicking premium card -->
+                <div class="relative w-full max-w-sm rounded-3xl border border-white/10 p-4 sm:p-6 bg-navy-900/60 backdrop-blur-sm shadow-premium overflow-hidden transform hover:scale-[1.02] transition-transform duration-500">
+                    
+                    <!-- Decorative gold mesh -->
+                    <div class="absolute -right-16 -top-16 w-32 h-32 bg-gold-400/10 rounded-full blur-xl"></div>
+                    
+                    <!-- Character Illustative Area -->
+                    <div class="bg-gradient-to-b from-navy-950 to-navy-900 rounded-2xl p-4 sm:p-6 mb-4 flex flex-col items-center justify-center border border-white/5 relative min-h-[300px]">
+                        <!-- Character SVG Container -->
+                        <div class="w-full h-48 flex justify-center items-center relative mb-4">
+                            <!-- Male & Female Elegant Line Avatars with custom CSS -->
+                            <svg viewBox="0 0 200 120" class="w-full h-full drop-shadow-[0_8px_16px_rgba(195,132,35,0.15)]">
+                                <!-- Background subtle elements -->
+                                <circle cx="100" cy="60" r="45" fill="rgba(195, 132, 35, 0.05)" stroke="rgba(195, 132, 35, 0.15)" stroke-width="1" stroke-dasharray="4 4"/>
+                                <path d="M 100 0 L 100 120" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                                
+                                <!-- Female Character (Left) -->
+                                <g transform="translate(10, 0)">
+                                    <!-- Body/Suit Jacket -->
+                                    <path d="M40 110 L45 80 L55 75 L65 80 L70 110 Z" fill="#DDA542" opacity="0.85"/>
+                                    <path d="M48 78 L55 92 L62 78" fill="none" stroke="#0B1528" stroke-width="2"/>
+                                    <!-- Inner blouse -->
+                                    <polygon points="51,75 59,75 55,83" fill="#FFFFFF"/>
+                                    <!-- Face & Neck -->
+                                    <path d="M51 75 L51 68 L59 68 L59 75 Z" fill="#FADBC8"/>
+                                    <circle cx="55" cy="55" r="14" fill="#FADBC8"/>
+                                    <!-- Hair -->
+                                    <path d="M38 52 C38 35 72 35 72 52 C72 58 68 62 68 62 L42 62 C42 62 38 58 38 52" fill="#2D221E"/>
+                                    <path d="M38 52 C38 42 45 40 55 40 C65 40 72 42 72 52" fill="#42342E"/>
+                                    <!-- Tablet -->
+                                    <rect x="58" y="72" width="22" height="30" rx="2" fill="#E2E8F0" transform="rotate(-15, 69, 87)"/>
+                                    <rect x="61" y="75" width="16" height="24" rx="1" fill="#1E293B" transform="rotate(-15, 69, 87)"/>
+                                    <!-- Tablet Content -->
+                                    <line x1="64" y1="80" x2="74" y2="77" stroke="#dda542" stroke-width="1" transform="rotate(-15, 69, 87)"/>
+                                    <line x1="64" y1="84" x2="71" y2="82" stroke="#FFFFFF" stroke-width="1" transform="rotate(-15, 69, 87)"/>
+                                </g>
+
+                                <!-- Male Character (Right) -->
+                                <g transform="translate(80, 0)">
+                                    <!-- Body/Suit Navy Jacket -->
+                                    <path d="M40 110 L45 78 L55 72 L65 78 L70 110 Z" fill="#0F172A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                                    <!-- Open lapel and shirt -->
+                                    <path d="M47 78 L55 94 L63 78" fill="none" stroke="#1E293B" stroke-width="2"/>
+                                    <polygon points="50,72 60,72 55,84" fill="#E2E8F0"/>
+                                    <!-- Face & Neck -->
+                                    <path d="M51 72 L51 65 L59 65 L59 72 Z" fill="#FCE5D8"/>
+                                    <circle cx="55" cy="51" r="14" fill="#FCE5D8"/>
+                                    <!-- Hair -->
+                                    <path d="M38 48 C38 34 72 34 72 48 L70 54 L40 54 Z" fill="#1A1513"/>
+                                    <!-- Hair details -->
+                                    <path d="M38 48 C42 41 48 38 55 42 C59 38 68 40 72 48" fill="none" stroke="#2D221E" stroke-width="1.5"/>
+                                    <!-- Tablet -->
+                                    <rect x="25" y="72" width="22" height="30" rx="2" fill="#E2E8F0" transform="rotate(15, 36, 87)"/>
+                                    <rect x="28" y="75" width="16" height="24" rx="1" fill="#1E293B" transform="rotate(15, 36, 87)"/>
+                                    <!-- Tablet Content -->
+                                    <line x1="31" y1="80" x2="41" y2="83" stroke="#dda542" stroke-width="1" transform="rotate(15, 36, 87)"/>
+                                    <line x1="31" y1="84" x2="38" y2="86" stroke="#FFFFFF" stroke-width="1" transform="rotate(15, 36, 87)"/>
+                                </g>
+                            </svg>
+                            <!-- Animated Speech bubbles -->
+                            <div class="absolute top-2 left-2 bg-gold-500 text-navy-950 font-bold text-[10px] px-2.5 py-1 rounded-full shadow-lg transform -rotate-6 animate-bounce">
+                                이번 상석 배치는 대성공!
+                            </div>
+                            <div class="absolute bottom-6 right-2 bg-navy-950 border border-gold-400 text-gold-400 font-bold text-[10px] px-2.5 py-1 rounded-full shadow-lg transform rotate-3">
+                                5분 전 보길 잘했어요!
+                            </div>
+                        </div>
+
+                        <!-- Real-time dynamic success metrics -->
+                        <div class="w-full text-center space-y-1">
+                            <p class="text-xs text-slate-400 font-medium">B2B 정식 프로그램</p>
+                            <div class="flex items-center justify-center gap-1.5 text-xs text-gold-400 font-semibold">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <span class="text-slate-200 ml-1">4.9 / 5.0 (신입사원 만족도)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Feature Quick badges -->
+                    <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                        <div class="bg-white/5 border border-white/5 py-2 px-3 rounded-xl flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-mobile-screen-button text-gold-400"></i>
+                            <span class="text-slate-300 font-medium">모바일 100%</span>
+                        </div>
+                        <div class="bg-white/5 border border-white/5 py-2 px-3 rounded-xl flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-volume-xmark text-gold-400"></i>
+                            <span class="text-slate-300 font-medium">자막 완벽 지원</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Self-Quiz Section (페인포인트 공감 문구 및 기대 효과) -->
+    <section id="test" class="py-16 sm:py-24 bg-navy-900 border-y border-white/5 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-12">
+                <span class="text-gold-400 font-bold tracking-widest text-xs sm:text-sm uppercase">Self Assessment</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-400">
+                    혹시 아래 상황에서 등줄기에 식은땀을 흘려보셨나요?
+                </h2>
+                <p class="text-sm sm:text-base text-slate-400 max-w-lg mx-auto">
+                    체크할 때마다 공감된다면, 당신은 지금 즉시 '주도(酒道) 솔루션'이 필요합니다.
+                </p>
+            </div>
+
+            <!-- Interative Checklist / Card Selector -->
+            <div class="space-y-4">
+                <!-- Painpoint Card 1 -->
+                <div onclick="togglePainpoint(1)" id="pain-1" class="group cursor-pointer bg-navy-950/50 hover:bg-navy-950 border border-white/5 hover:border-gold-500/30 p-5 rounded-2xl flex items-center justify-between transition-all duration-300 transform hover:-translate-y-0.5">
+                    <div class="flex items-center gap-4">
+                        <div id="check-icon-1" class="w-7 h-7 rounded-full border border-white/20 flex items-center justify-center text-slate-500 transition-colors group-hover:border-gold-500">
+                            <i class="fa-solid fa-check text-sm opacity-0 transition-opacity"></i>
+                        </div>
+                        <p class="text-sm sm:text-base font-medium text-slate-300 transition-colors group-hover:text-white">
+                            "상석 배치가 헷갈려서 구석에 앉았다가 찍혔어요."
+                        </p>
+                    </div>
+                    <span class="text-slate-600 group-hover:text-gold-400 text-xs font-semibold uppercase tracking-wider hidden sm:block">공감 82.1%</span>
+                </div>
+
+                <!-- Painpoint Card 2 -->
+                <div onclick="togglePainpoint(2)" id="pain-2" class="group cursor-pointer bg-navy-950/50 hover:bg-navy-950 border border-white/5 hover:border-gold-500/30 p-5 rounded-2xl flex items-center justify-between transition-all duration-300 transform hover:-translate-y-0.5">
+                    <div class="flex items-center gap-4">
+                        <div id="check-icon-2" class="w-7 h-7 rounded-full border border-white/20 flex items-center justify-center text-slate-500 transition-colors group-hover:border-gold-500">
+                            <i class="fa-solid fa-check text-sm opacity-0 transition-opacity"></i>
+                        </div>
+                        <p class="text-sm sm:text-base font-medium text-slate-300 transition-colors group-hover:text-white">
+                            "갑작스런 건배사에 당황해서 소리만 질렀어요."
+                        </p>
+                    </div>
+                    <span class="text-slate-600 group-hover:text-gold-400 text-xs font-semibold uppercase tracking-wider hidden sm:block">공감 74.5%</span>
+                </div>
+
+                <!-- Painpoint Card 3 -->
+                <div onclick="togglePainpoint(3)" id="pain-3" class="group cursor-pointer bg-navy-950/50 hover:bg-navy-950 border border-white/5 hover:border-gold-500/30 p-5 rounded-2xl flex items-center justify-between transition-all duration-300 transform hover:-translate-y-0.5">
+                    <div class="flex items-center gap-4">
+                        <div id="check-icon-3" class="w-7 h-7 rounded-full border border-white/20 flex items-center justify-center text-slate-500 transition-colors group-hover:border-gold-500">
+                            <i class="fa-solid fa-check text-sm opacity-0 transition-opacity"></i>
+                        </div>
+                        <p class="text-sm sm:text-base font-medium text-slate-300 transition-colors group-hover:text-white">
+                            "술을 강권하지 않는 회사지만, 정중히 거절하는 선을 몰라 난처했습니다."
+                        </p>
+                    </div>
+                    <span class="text-slate-600 group-hover:text-gold-400 text-xs font-semibold uppercase tracking-wider hidden sm:block">공감 68.9%</span>
+                </div>
+            </div>
+
+            <!-- Solution Pitch Box (솔루션 제시) -->
+            <div class="mt-12 p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-gold-600 to-gold-400 text-navy-950 text-center space-y-4 shadow-premium relative overflow-hidden">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(255,255,255,0.15),transparent_40%)]"></div>
+                <i class="fa-solid fa-shield-halved text-4xl text-navy-950 opacity-90"></i>
+                <p class="text-lg sm:text-2xl font-black tracking-tight leading-snug">
+                    "당신의 비즈니스 평판, 단 5분으로 지킬 수 있습니다."
+                </p>
+                <p class="text-xs sm:text-sm font-semibold opacity-90 max-w-lg mx-auto">
+                    학교에선 배울 수 없고, 회사 선배들도 가르쳐주지 않는 한국 최고 권위 '한국술교육원'의 100% 공식 검증 가이드를 전달합니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Course Features Section (교육과정 주요 특징 자세히 기술) -->
+    <section id="features" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-gold-400 font-bold tracking-widest text-xs sm:text-sm uppercase">Our Strengths</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+                단순한 음주를 넘어 비즈니스 교양으로
+            </h2>
+            <p class="text-sm sm:text-base text-slate-400 max-w-lg mx-auto">
+                우리는 회식을 '두려운 숙제'가 아닌 '기회의 무대'로 바꿉니다.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature 1: 공신력 -->
+            <div class="bg-navy-900 border border-white/5 hover:border-gold-500/20 p-8 rounded-2xl space-y-4 transition-all duration-300 hover:shadow-premium group">
+                <div class="w-12 h-12 rounded-xl bg-gold-500/10 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                    <i class="fa-solid fa-bookmark text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-100 group-hover:text-gold-300 transition-colors">한국술교육원 표준 검수 완료</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    국내 최고 권위의 비즈니스 매너 고증 기관에서 자문 및 최종 감수를 완료한 가이드를 제공합니다. 출처 불명확한 인터넷 찌라시 팁이 아닌 신뢰도 100%의 확실한 비즈니스 스탠다드를 배웁니다.
+                </p>
+            </div>
+
+            <!-- Feature 2: 마이크로러닝 -->
+            <div class="bg-navy-900 border border-white/5 hover:border-gold-500/20 p-8 rounded-2xl space-y-4 transition-all duration-300 hover:shadow-premium group">
+                <div class="w-12 h-12 rounded-xl bg-gold-500/10 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                    <i class="fa-solid fa-clock-rotate-left text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-100 group-hover:text-gold-300 transition-colors">5분 모바일 최적화 숏폼</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    길고 루즈한 비즈니스 매너 강의는 가라! 회식 시작 10분 전, 스마트폰만 있다면 이동 중에도 핵심만 쏙쏙 골라 들을 수 있도록 모바일 뷰 최적화 및 100% 자막 기반 무음 시청 환경을 지원합니다.
+                </p>
+            </div>
+
+            <!-- Feature 3: POV 영상 전략 -->
+            <div class="bg-navy-900 border border-white/5 hover:border-gold-500/20 p-8 rounded-2xl space-y-4 transition-all duration-300 hover:shadow-premium group">
+                <div class="w-12 h-12 rounded-xl bg-gold-500/10 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                    <i class="fa-solid fa-eye text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-100 group-hover:text-gold-300 transition-colors">1인칭 POV 시뮬레이션</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    제3자 시점에서 관망하는 흔한 연출이 아닙니다. 실제 상사와 술자리에 앉아 술을 따르고 받는 상황을 1인칭 관점(POV)으로 제작하여 별도의 텍스트 설명 없이도 행동을 직관적으로 교정할 수 있도록 유도합니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Curriculum Section (상세 커리큘럼 소개) -->
+    <section id="curriculum" class="py-16 sm:py-24 bg-navy-900/40 border-y border-white/5">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-16">
+                <span class="text-gold-400 font-bold tracking-widest text-xs sm:text-sm uppercase">Curriculum Overview</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+                    회식의 시작부터 끝까지 밀착 에스코트
+                </h2>
+                <p class="text-sm sm:text-base text-slate-400 max-w-lg mx-auto">
+                    가장 완성도 높고 고도화된 3대 모듈 구성, 총 8차시 커리큘럼을 소개합니다.
+                </p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 sm:gap-4 mb-10">
+                <button onclick="switchTab(1)" id="tab-btn-1" class="px-5 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-gold-500 text-navy-950 shadow-md">
+                    Module 1. Strategy (회식 전)
+                </button>
+                <button onclick="switchTab(2)" id="tab-btn-2" class="px-5 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white">
+                    Module 2. Execution (술자리 중)
+                </button>
+                <button onclick="switchTab(3)" id="tab-btn-3" class="px-5 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white">
+                    Module 3. Professionalism (술자리 너머)
+                </button>
+            </div>
+
+            <!-- Tab Panels -->
+            <div class="bg-navy-950 border border-white/5 p-6 sm:p-10 rounded-3xl min-h-[300px]">
+                
+                <!-- Module 1: Strategy -->
+                <div id="tab-panel-1" class="space-y-6">
+                    <div class="border-b border-white/5 pb-4">
+                        <h4 class="text-lg font-bold text-gold-400">Module 1. Strategy : 회식 전, 승부는 앉기 전에 결정된다</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">도착 10분 전부터 완벽한 동선을 확보하고 상석을 세팅하여 주니어로서의 첫 번째 프로페셔널 평판을 획득하는 모듈입니다.</p>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">1</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"회식도 업무인가요?" 평판이 바뀌는 5분의 차이</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">도착 예절 및 회식 자리를 대하는 신입사원의 최적의 마음가짐</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">2</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"문 앞이 좋을까요, 구석이 좋을까요?" 당황하지 않고 상석 안내하는 법</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">상황별 상석 배치 정밀 가이드와 좌석 전략 수립</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 2: Execution (Initially Hidden) -->
+                <div id="tab-panel-2" class="hidden space-y-6">
+                    <div class="border-b border-white/5 pb-4">
+                        <h4 class="text-lg font-bold text-gold-400">Module 2. Execution : 술자리 중, 실수는 지우고 존재감은 채우는 법</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">첫 잔 따르기부터 건배 제의 대처, 정중한 거절 매너까지 술자리 한가운데서 발생하는 모든 변수를 스마트하게 해결합니다.</p>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">3</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"첫 잔부터 실례했습니다" 소리 안 듣는 손 위치의 정석</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">술잔을 따르고 받을 때 한끗 차이로 손윗사람의 신뢰를 획득하는 신체 언어</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">4</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"황금 비율 알려드려요?" 분위기를 녹이는 소맥 제조술</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">분위기메이커로서의 자연스럽고 거부감 없는 소맥 제조 테크닉</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">5</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">갑작스러운 "한마디 해봐" 당황하지 않는 10초 필살기</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">갑작스러운 건배사에 식은땀 흘리지 않는 황금 멘트 템플릿</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">6</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"한 잔 더?" 기분 상하지 않는 거절의 기술</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">무리하게 주는 술을 우아하고 정중하게 거절하여 갈등을 예방하는 화법</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 3: Professionalism (Initially Hidden) -->
+                <div id="tab-panel-3" class="hidden space-y-6">
+                    <div class="border-b border-white/5 pb-4">
+                        <h4 class="text-lg font-bold text-gold-400">Module 3. Professionalism : 술자리 너머, '신뢰'를 완성하는 한 끗 차이</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">양주, 와인 같은 고급 주종을 맞닥뜨렸을 때도 세련되게 대처하고, 회식 다음 날 평판을 영구히 완성하는 마무리 프로세스입니다.</p>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">7</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"준비된 인재는 주종을 가리지 않습니다" 와인·위스키 비즈니스 미팅 매뉴얼</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">어색하고 격식 있는 고급 서양식 미팅 시 식기와 와인글라스 매너 완벽 마스터</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <span class="w-8 h-8 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center font-bold text-sm flex-shrink-0">8</span>
+                            <div>
+                                <h5 class="font-bold text-slate-200">"술자리는 '다음 날'에 끝납니다" 평판을 완성하는 피드백 매너</h5>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1">다음 날 아침 감사 문자, 대화 리마인드로 상대방의 기억에 '에이스'로 확고히 남는 매너</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Benefits Section (추가 혜택 강조) -->
+    <section id="benefits" class="py-16 sm:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-gold-400 font-bold tracking-widest text-xs sm:text-sm uppercase">Exclusive Rewards</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+                지금 수강을 완료해야 하는 완벽한 혜택
+            </h2>
+            <p class="text-sm sm:text-base text-slate-400 max-w-lg mx-auto">
+                더 빠르게 학습 효과를 전이하고, 수료증을 통해 사내 교육 인정을 받아가세요.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <!-- Benefit 1: Action Guide Card -->
+            <div class="group bg-navy-900 border border-white/5 p-6 sm:p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:border-gold-500/30">
+                <div class="space-y-4">
+                    <span class="bg-gold-500 text-navy-950 font-bold text-xs px-3 py-1 rounded-full uppercase">수강생 전원 제공</span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-slate-100">현업 적용 액션 가이드 요약 카드</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        모든 강의의 노하우를 스마트폰 화면에 딱 맞춰 제작된 1장짜리 핵심 요약 카드 이미지로 제공합니다. 다운로드해 저장해두면, 인터넷이 느린 지하철이나 긴박한 회식 1분 직전에도 스크롤 한 번에 복습이 가능합니다.
+                    </p>
+                </div>
+                <!-- Card mockup with Hover Animation -->
+                <div class="mt-8 bg-gradient-to-tr from-gold-900 to-gold-600 rounded-2xl p-4 flex items-center justify-between border border-gold-400/20 shadow-md group-hover:scale-[1.03] transition-transform duration-300">
+                    <div class="space-y-1">
+                        <p class="text-navy-950 font-extrabold text-xs">주도(酒道) 에티켓 카드</p>
+                        <p class="text-white font-light text-[10px] opacity-90">언제 어디서든 스마트폰 퀵 뷰</p>
+                    </div>
+                    <i class="fa-solid fa-cloud-arrow-down text-navy-950 text-2xl"></i>
+                </div>
+            </div>
+
+            <!-- Benefit 2: Certificate -->
+            <div class="group bg-navy-900 border border-white/5 p-6 sm:p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:border-gold-500/30">
+                <div class="space-y-4">
+                    <span class="bg-gold-500 text-navy-950 font-bold text-xs px-3 py-1 rounded-full uppercase">수강 완료 시</span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-slate-100">수강 완료 공식 수료증</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        8차시 전 과정을 무사히 이수 완료한 스마트 신입사원에게 사내 인재개발원 명의의 정식 수료증(한국술교육원 표준 검수 반영)을 증정합니다. 수료 내역은 사내 교육 마일리지나 자기개발 실적에 활용할 수 있도록 정식 PDF 포맷을 지원합니다.
+                    </p>
+                </div>
+                <!-- Certificate mockup with Hover Animation -->
+                <div class="mt-8 bg-gradient-to-tr from-slate-900 to-slate-800 rounded-2xl p-4 flex items-center justify-between border border-white/10 shadow-md group-hover:scale-[1.03] transition-transform duration-300">
+                    <div class="space-y-1">
+                        <p class="text-gold-400 font-extrabold text-xs">CERTIFICATE OF COMPLETION</p>
+                        <p class="text-slate-300 font-light text-[10px]">수료자: 홍 길 동 (정식 수료)</p>
+                    </div>
+                    <i class="fa-solid fa-award text-gold-400 text-2xl animate-pulse"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section (즉각적인 신청 유도) -->
+    <section id="register" class="py-16 sm:py-24 bg-navy-900/60 border-t border-white/5 relative">
+        <div class="max-w-xl mx-auto px-4 sm:px-6">
+            <div class="text-center space-y-4 mb-10">
+                <span class="text-gold-400 font-bold tracking-widest text-xs sm:text-sm uppercase">Register Now</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                    지금 바로 사내 교육을 접수하세요!
+                </h2>
+                <p class="text-sm text-slate-400">
+                    * 정원 제한: ~ 2026. 06. 30 선착순 마감 예정
+                </p>
+            </div>
+
+            <!-- Form Frame -->
+            <div class="bg-navy-950 border border-white/5 rounded-3xl p-6 sm:p-8 shadow-premium space-y-6">
+                <form id="regForm" onsubmit="handleRegistration(event)" class="space-y-5">
+                    <!-- Name Input -->
+                    <div class="space-y-2">
+                        <label for="name" class="block text-xs font-bold text-slate-300 uppercase tracking-wider">이름</label>
+                        <div class="relative">
+                            <input type="text" id="name" required class="w-full bg-navy-900 border border-white/10 rounded-xl py-3 px-4 pl-11 text-slate-200 text-sm focus:outline-none focus:border-gold-500 transition-colors" placeholder="홍길동">
+                            <i class="fa-solid fa-user absolute left-4 top-3.5 text-slate-500 text-sm"></i>
+                        </div>
+                    </div>
+
+                    <!-- Email Input -->
+                    <div class="space-y-2">
+                        <label for="email" class="block text-xs font-bold text-slate-300 uppercase tracking-wider">회사 이메일 주소</label>
+                        <div class="relative">
+                            <input type="email" id="email" required class="w-full bg-navy-900 border border-white/10 rounded-xl py-3 px-4 pl-11 text-slate-200 text-sm focus:outline-none focus:border-gold-500 transition-colors" placeholder="yourname@company.com">
+                            <i class="fa-solid fa-envelope absolute left-4 top-3.5 text-slate-500 text-sm"></i>
+                        </div>
+                    </div>
+
+                    <!-- Company Input -->
+                    <div class="space-y-2">
+                        <label for="company" class="block text-xs font-bold text-slate-300 uppercase tracking-wider">소속 회사 및 부서</label>
+                        <div class="relative">
+                            <input type="text" id="company" required class="w-full bg-navy-900 border border-white/10 rounded-xl py-3 px-4 pl-11 text-slate-200 text-sm focus:outline-none focus:border-gold-500 transition-colors" placeholder="디지털기획팀 주임">
+                            <i class="fa-solid fa-building absolute left-4 top-3.5 text-slate-500 text-sm"></i>
+                        </div>
+                    </div>
+
+                    <!-- Agreement Checkbox -->
+                    <div class="flex items-start gap-3 pt-2">
+                        <input type="checkbox" id="agree" required class="mt-1 accent-gold-500 cursor-pointer h-4 w-4 rounded">
+                        <label for="agree" class="text-xs text-slate-400 cursor-pointer select-none">
+                            개인정보 수집 및 사내 수강 관리 내역 전송에 동의합니다. (필수)
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full mt-2 bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-navy-950 font-bold py-4 px-6 rounded-xl transition-all duration-300 shadow-lg hover:shadow-gold-neon transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-2">
+                        <span>온라인 즉시 수강신청 완료</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Small trust banner -->
+                <div class="pt-4 border-t border-white/5 flex items-center justify-center gap-3 text-[10px] sm:text-xs text-slate-500">
+                    <span class="flex items-center gap-1"><i class="fa-solid fa-lock"></i> SSL 암호화</span>
+                    <span>•</span>
+                    <span class="flex items-center gap-1"><i class="fa-solid fa-shield"></i> 무단 전재 금지</span>
+                    <span>•</span>
+                    <span class="flex items-center gap-1"><i class="fa-solid fa-certificate"></i> 정식 이수 인정</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-navy-950 border-t border-white/5 py-12 sm:py-16 text-xs sm:text-sm text-slate-400">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            
+            <!-- Company Info left -->
+            <div class="md:col-span-8 space-y-4 text-center md:text-left">
+                <div class="flex items-center justify-center md:justify-start gap-3">
+                    <div class="w-8 h-8 rounded-lg bg-gold-500/10 flex items-center justify-center text-gold-400">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <span class="font-bold text-slate-200">인재개발원 사내 교육지원팀 (HRD)</span>
+                </div>
+                <p class="text-slate-500 leading-relaxed max-w-xl mx-auto md:mx-0 text-[11px] sm:text-xs">
+                    본 사이트는 사내 임직원을 위한 "실전 주도(酒道) 마이크로러닝 과정" 학습 신청 및 안내 전용 페이지입니다. <br>
+                    정식 운영: 사내 인재개발 교육본부 | 콘텐츠 검수 및 공식 표준 제공: 한국술교육원 | 문의: 사내 교육팀 내선 번호 0200
+                </p>
+                <p class="text-slate-600 text-[10px]">
+                    &copy; 2026 Corporate HRD Center & Korea Liquor Institute. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Logos block right -->
+            <div class="md:col-span-4 flex flex-col sm:flex-row items-center justify-center md:justify-end gap-6 text-slate-500">
+                <div class="text-center md:text-right space-y-1">
+                    <p class="text-[11px] font-bold text-slate-300">공식 제휴 및 검수 기관</p>
+                    <p class="text-[10px]">한국술교육원 공식 검수 표준 반영</p>
+                </div>
+                <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-white/5">
+                    <i class="fa-solid fa-circle-check text-gold-400 text-lg"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA button -->
+    <div class="md:hidden fixed bottom-4 right-4 left-4 z-40">
+        <a href="#register" class="bg-gradient-to-r from-gold-500 to-gold-400 text-navy-950 font-bold py-3.5 px-6 rounded-2xl shadow-premium block text-center text-sm transform hover:scale-105 transition-all duration-300">
+            실전 주도 치트키 바로 신청하기
+        </a>
+    </div>
+
+    <!-- Custom Success Popup Modal -->
+    <div id="successModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-950/80 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="bg-navy-900 border border-gold-500/30 rounded-3xl p-8 max-w-sm w-full text-center space-y-6 transform scale-95 transition-transform duration-300" id="modalCard">
+            <div class="w-16 h-16 rounded-full bg-gold-500/10 text-gold-400 flex items-center justify-center text-3xl mx-auto border border-gold-500/20">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            
+            <div class="space-y-2">
+                <h3 class="text-xl font-extrabold text-white">수강 신청 완료!</h3>
+                <p class="text-sm text-slate-400">
+                    사내 메일 주소로 <span id="displayEmail" class="text-gold-400 font-bold">yourname@company.com</span> 확인 코드가 발송되었습니다.
+                </p>
+                <p class="text-xs text-slate-500">
+                    회식 직전 5분 마이크로러닝 숏폼 강의 이수 코드가 함께 배포됩니다.
+                </p>
+            </div>
+
+            <button onclick="closeModal()" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold py-3 px-6 rounded-xl transition-colors text-sm">
+                확인
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interations and Flow -->
+    <script>
+        // 1. Pain Point interactive checkbox toggle
+        function togglePainpoint(id) {
+            const card = document.getElementById(`pain-${id}`);
+            const checkIcon = document.getElementById(`check-icon-${id}`);
+            
+            if (card.classList.contains('border-gold-500/30')) {
+                // Untoggle
+                card.classList.remove('border-gold-500/30', 'bg-navy-950');
+                card.classList.add('border-white/5', 'bg-navy-950/50');
+                checkIcon.querySelector('i').classList.add('opacity-0');
+                checkIcon.classList.remove('border-gold-500', 'text-gold-400');
+            } else {
+                // Toggle
+                card.classList.remove('border-white/5', 'bg-navy-950/50');
+                card.classList.add('border-gold-500/30', 'bg-navy-950');
+                checkIcon.querySelector('i').classList.remove('opacity-0');
+                checkIcon.classList.add('border-gold-500', 'text-gold-400');
+            }
+        }
+
+        // 2. Tab switching logic for curriculum
+        function switchTab(tabNum) {
+            // Hide all panels
+            for (let i = 1; i <= 3; i++) {
+                document.getElementById(`tab-panel-${i}`).classList.add('hidden');
+                
+                // Reset button style
+                const btn = document.getElementById(`tab-btn-${i}`);
+                btn.className = "px-5 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white";
+            }
+            
+            // Show active panel
+            document.getElementById(`tab-panel-${tabNum}`).classList.remove('hidden');
+            
+            // Style active button
+            const activeBtn = document.getElementById(`tab-btn-${tabNum}`);
+            activeBtn.className = "px-5 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-gold-500 text-navy-950 shadow-md";
+        }
+
+        // 3. Form Submission handler
+        function handleRegistration(event) {
+            event.preventDefault();
+            
+            const emailInput = document.getElementById('email').value;
+            document.getElementById('displayEmail').innerText = emailInput;
+            
+            // Open custom Modal instead of alert()
+            const modal = document.getElementById('successModal');
+            const modalCard = document.getElementById('modalCard');
+            
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modalCard.classList.remove('scale-95');
+            modalCard.classList.add('scale-100');
+            
+            // Reset form
+            document.getElementById('regForm').reset();
+        }
+
+        // 4. Close Modal
+        function closeModal() {
+            const modal = document.getElementById('successModal');
+            const modalCard = document.getElementById('modalCard');
+            
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modalCard.classList.remove('scale-100');
+            modalCard.classList.add('scale-95');
+        }
+    </script>
+</body>
+</html>
